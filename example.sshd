@@ -1,0 +1,3 @@
+permitrootlogin no
+permitemptypasswords no
+passwordauthentication yes
